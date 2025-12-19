@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - MediShop</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo" style="text-decoration: none; color: inherit;">MediShop</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏠 Home</a></li>
+                    <li><a href="categories.html">📂 Categories</a></li>
+                    <li><a href="products.html">💊 Products</a></li>
+                    <li><a href="order-history.html">📦 Order History</a></li>
+                    <li><a href="login.html">👤 Login</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 Cart <span class="cart-count" id="cart-count">0</span></a></li>
+                </ul>
+                <form class="nav-search-form">
+                    <input type="text" class="nav-search-input" name="q" placeholder="Search medicines..." aria-label="Search products">
+                    <button type="submit" class="nav-search-btn">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Register Section -->
+    <section class="container">
+        <div class="form-container">
+            <h2 style="color: var(--primary-blue); text-align: center; margin-bottom: 2rem;">Create New Account</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="reg-full-name">Full Name *</label>
+                    <input type="text" id="reg-full-name" name="full-name" required placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-email">Email Address *</label>
+                    <input type="email" id="reg-email" name="email" required placeholder="your.email@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-password">Password *</label>
+                    <input type="password" id="reg-password" name="password" required placeholder="Minimum 6 characters">
+                </div>
+
+                <div class="form-group">
+                    <label for="reg-confirm-password">Confirm Password *</label>
+                    <input type="password" id="reg-confirm-password" name="confirm-password" required placeholder="Re-enter your password">
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">
+                    Register
+                </button>
+
+                <div style="text-align: center; margin-top: 1.5rem;">
+                    <p>Already have an account? <a href="login.html" style="color: var(--primary-blue); text-decoration: none; font-weight: 600;">Login here</a></p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About MediShop</h3>
+                <p>Your trusted online pharmacy for authentic medicines and healthcare products.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@medishop.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Health Street, Medical City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MediShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

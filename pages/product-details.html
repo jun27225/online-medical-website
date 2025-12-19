@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - MediShop</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo" style="text-decoration: none; color: inherit;">MediShop</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏠 Home</a></li>
+                    <li><a href="categories.html">📂 Categories</a></li>
+                    <li><a href="products.html">💊 Products</a></li>
+                    <li><a href="order-history.html">📦 Order History</a></li>
+                    <li><a href="login.html">👤 Login</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 Cart <span class="cart-count" id="cart-count">0</span></a></li>
+                </ul>
+                <form class="nav-search-form">
+                    <input type="text" class="nav-search-input" name="q" placeholder="Search medicines..." aria-label="Search products">
+                    <button type="submit" class="nav-search-btn">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Product Details Section -->
+    <section class="container" id="product-details-page">
+        <div class="product-details">
+            <div class="product-details-image" id="product-main-image">💊</div>
+            <div class="product-details-info">
+                <p class="product-breadcrumb">
+                    <a href="../index.html">Home</a> /
+                    <a href="products.html" id="product-category-link">Products</a> /
+                    <span id="product-name">Paracetamol 500mg</span>
+                </p>
+                <h1 id="product-title">Paracetamol 500mg</h1>
+                <div class="product-details-price" id="product-price">£5.99</div>
+                <p class="product-details-short" id="product-short-description">Fast-acting pain relief and fever reducer.</p>
+                <div class="product-details-description" id="product-description">
+                    <p>Detailed description will appear here.</p>
+                </div>
+                <div class="product-details-meta">
+                    <h4>Key Benefits</h4>
+                    <ul id="product-benefits"></ul>
+                    <h4>Dosage</h4>
+                    <p id="product-dosage"></p>
+                    <h4>Precautions</h4>
+                    <p id="product-precautions"></p>
+                </div>
+                <button class="btn btn-primary add-to-cart-btn" 
+                        id="product-add-to-cart"
+                        data-id="1" 
+                        data-name="Paracetamol 500mg" 
+                        data-price="5.99" 
+                        data-image="💊"
+                        style="font-size: 1.2rem; padding: 1rem 2rem;">
+                    Add to Cart
+                </button>
+            </div>
+        </div>
+
+        <!-- Related Products -->
+        <div class="related-products">
+            <h2 class="section-title">Related Products</h2>
+            <div class="products-grid" id="related-products-list">
+                <!-- Dynamic related products -->
+            </div>
+        </div>
+    </section>
+
+    <section class="container product-not-found" id="product-not-found" style="display: none;">
+        <div class="empty-cart">
+            <div class="empty-cart-icon">🤔</div>
+            <h2>Product Not Found</h2>
+            <p>The product you are looking for is currently unavailable.</p>
+            <a href="products.html" class="btn btn-primary" style="margin-top: 1rem;">Browse Products</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About MediShop</h3>
+                <p>Your trusted online pharmacy for authentic medicines and healthcare products.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@medishop.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Health Street, Medical City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MediShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

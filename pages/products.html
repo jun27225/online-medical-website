@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - MediShop</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo" style="text-decoration: none; color: inherit;">MediShop</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏠 Home</a></li>
+                    <li><a href="categories.html">📂 Categories</a></li>
+                    <li><a href="products.html">💊 Products</a></li>
+                    <li><a href="order-history.html">📦 Order History</a></li>
+                    <li><a href="login.html">👤 Login</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 Cart <span class="cart-count" id="cart-count">0</span></a></li>
+                </ul>
+                <form class="nav-search-form">
+                    <input type="text" class="nav-search-input" name="q" placeholder="Search medicines..." aria-label="Search products">
+                    <button type="submit" class="nav-search-btn">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Products Section -->
+    <section class="container" id="products-page">
+        <h2 class="section-title">All Products</h2>
+        
+        <!-- Category Filter -->
+        <div style="margin-bottom: 2rem; text-align: center;">
+            <button class="btn btn-secondary" onclick="filterProducts('all')" style="margin: 0.25rem;">All</button>
+            <button class="btn btn-secondary" onclick="filterProducts('pain-relief')" style="margin: 0.25rem;">Pain Relief</button>
+            <button class="btn btn-secondary" onclick="filterProducts('vitamins')" style="margin: 0.25rem;">Vitamins</button>
+            <button class="btn btn-secondary" onclick="filterProducts('skincare')" style="margin: 0.25rem;">Skincare</button>
+            <button class="btn btn-secondary" onclick="filterProducts('digestive')" style="margin: 0.25rem;">Digestive</button>
+        </div>
+
+        <div class="products-grid"  id="productsGrid">
+            <div class="product-card" data-category="pain-relief">
+                <div class="product-image"><img src="../images/Paracetamol 500 mg.jpg" alt="Paracetamol 500mg" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Paracetamol 500mg</h3>
+                    <p class="product-description">Fast-acting pain relief and fever reducer. Suitable for adults and children.</p>
+                    <div class="product-price">£5.99</div>
+                    <a href="product-details.html?id=prod1" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="1" 
+                            data-name="Paracetamol 500mg" 
+                            data-price="5.99" 
+                            data-image="images/Paracetamol 500 mg.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="pain-relief">
+                <div class="product-image"><img src="../images/Ibuprofen Tablets 200 mg.jpg" alt="Ibuprofen 200mg" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Ibuprofen 200mg</h3>
+                    <p class="product-description">Anti-inflammatory pain reliever for muscle and joint pain.</p>
+                    <div class="product-price">£6.99</div>
+                    <a href="product-details.html?id=prod2" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="2" 
+                            data-name="Ibuprofen 200mg" 
+                            data-price="6.99" 
+                            data-image="images/Ibuprofen Tablets 200 mg.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="vitamins">
+                <div class="product-image"><img src="../images/Vitamin D3 1000IU.jpg" alt="Vitamin D3 1000IU" style="max-width: 100%; height: 130%;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Vitamin D3 1000IU</h3>
+                    <p class="product-description">Essential vitamin D supplement for bone health and immune support.</p>
+                    <div class="product-price">£12.99</div>
+                    <a href="product-details.html?id=prod3" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="3" 
+                            data-name="Vitamin D3 1000IU" 
+                            data-price="12.99" 
+                            data-image="images/Vitamin D3 1000IU.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="vitamins">
+                <div class="product-image"><img src="../images/Multivitamin.jpg" alt="Multivitamin Complex" style="max-width: 100%; height: 130%;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Multivitamin Complex</h3>
+                    <p class="product-description">Complete daily multivitamin with essential nutrients.</p>
+                    <div class="product-price">£18.99</div>
+                    <a href="product-details.html?id=prod4" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="4" 
+                            data-name="Multivitamin Complex" 
+                            data-price="18.99" 
+                            data-image="images/Multivitamin.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="skincare">
+                <div class="product-image"><img src="../images/Moisturizing Lotion .jpg" alt="Moisturizing Lotion" style="max-width: 100%; height: 120%;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Moisturizing Lotion</h3>
+                    <p class="product-description">Hydrating lotion for dry and sensitive skin. Fragrance-free formula.</p>
+                    <div class="product-price">£8.99</div>
+                    <a href="product-details.html?id=prod5" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="5" 
+                            data-name="Moisturizing Lotion" 
+                            data-price="8.99" 
+                            data-image="images/Moisturizing Lotion .jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="skincare">
+                <div class="product-image"><img src="../images/Eucerin Sun.jpg" alt="Sunscreen SPF 50" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Sunscreen SPF 50</h3>
+                    <p class="product-description">Broad-spectrum protection against UVA and UVB rays.</p>
+                    <div class="product-price">£14.99</div>
+                    <a href="product-details.html?id=prod6" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="6" 
+                            data-name="Sunscreen SPF 50" 
+                            data-price="14.99" 
+                            data-image="images/Eucerin Sun.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="digestive">
+                <div class="product-image"><img src="../images/Produto Internacional.jpg" alt="Probiotic Capsules" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Probiotic Capsules</h3>
+                    <p class="product-description">Digestive health support with live cultures. 30 capsules.</p>
+                    <div class="product-price">£15.99</div>
+                    <a href="product-details.html?id=prod7" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="7" 
+                            data-name="Probiotic Capsules" 
+                            data-price="15.99" 
+                            data-image="images/Produto Internacional.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="digestive">
+                <div class="product-image"><img src="../images/Antacid Tablets.jpg" alt="Antacid Tablets" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Antacid Tablets</h3>
+                    <p class="product-description">Fast relief from heartburn and acid indigestion.</p>
+                    <div class="product-price">£7.99</div>
+                    <a href="product-details.html?id=prod8" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="8" 
+                            data-name="Antacid Tablets" 
+                            data-price="7.99" 
+                            data-image="images/Antacid Tablets.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="respiratory">
+                <div class="product-image"><img src="../images/Inhaler Device.jpg" alt="Inhaler Device" style="max-width: 100%; height: auto;"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Inhaler Device</h3>
+                    <p class="product-description">Relief from asthma and respiratory symptoms.</p>
+                    <div class="product-price">£24.99</div>
+                    <a href="product-details.html?id=prod9" class="btn btn-secondary" style="margin-bottom: 0.5rem;">View Details</a>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="9" 
+                            data-name="Inhaler Device" 
+                            data-price="24.99" 
+                            data-image="images/Inhaler Device.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About MediShop</h3>
+                <p>Your trusted online pharmacy for authentic medicines and healthcare products.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@medishop.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Health Street, Medical City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MediShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediShop - Online Medicine Shopping</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo" style="text-decoration: none; color: inherit;">MediShop</a>
+            <button class="menu-toggle" id="menu-toggle" >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="index.html">🏠 Home</a></li>
+                    <li><a href="pages/categories.html">📂 Categories</a></li>
+                    <li><a href="pages/products.html">💊 Products</a></li>
+                    <li><a href="pages/order-history.html">📦 Order History</a></li>
+                    <li><a href="pages/login.html">👤 Login</a></li>
+                    <li><a href="pages/cart.html" class="cart-icon">🛒 Cart <span class="cart-count" id="cart-count">0</span></a></li>
+                </ul>
+                <form class="nav-search-form">
+                    <input type="text" class="nav-search-input" name="q" placeholder="Search medicines..." aria-label="Search products">
+                    <button type="submit" class="nav-search-btn">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Your Health, Our Priority</h1>
+            <p>Shop for authentic medicines and healthcare products from the comfort of your home</p>
+            <a href="pages/products.html" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="categories-grid">
+            <a href="pages/products.html?category=pain-relief" class="category-card">
+                <div class="category-icon">💊</div>
+                <h3>Pain Relief</h3>
+                <p>Fast-acting pain relief medications</p>
+            </a>
+            <a href="pages/products.html?category=vitamins" class="category-card">
+                <div class="category-icon">🧪</div>
+                <h3>Vitamins</h3>
+                <p>Essential vitamins and supplements</p>
+            </a>
+            <a href="pages/products.html?category=antibiotics" class="category-card">
+                <div class="category-icon">💉</div>
+                <h3>Antibiotics</h3>
+                <p>Prescription antibiotics</p>
+            </a>
+            <a href="pages/products.html?category=skincare" class="category-card">
+                <div class="category-icon">🧴</div>
+                <h3>Skincare</h3>
+                <p>Skincare and dermatology products</p>
+            </a>
+            <a href="pages/products.html?category=digestive" class="category-card">
+                <div class="category-icon">🍃</div>
+                <h3>Digestive Health</h3>
+                <p>Digestive aids and probiotics</p>
+            </a>
+            <a href="pages/products.html?category=respiratory" class="category-card">
+                <div class="category-icon">🌬️</div>
+                <h3>Respiratory</h3>
+                <p>Asthma and respiratory care</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-category="pain-relief">
+                <div class="product-image"><img src="./images/Paracetamol 500 mg.jpg" width="300"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Paracetamol 500mg</h3>
+                    <p class="product-description">Fast-acting pain relief and fever reducer</p>
+                    <div class="product-price">£5.99</div>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="1" 
+                            data-name="Paracetamol 500mg" 
+                            data-price="5.99" 
+                            data-image="images/Paracetamol 500 mg.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="vitamins">
+                <div class="product-image"><img src="./images/Vitamin D3 1000IU.jpg" width="100"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Vitamin D3 1000IU</h3>
+                    <p class="product-description">Essential vitamin D supplement for bone health</p>
+                    <div class="product-price">£12.99</div>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="3" 
+                            data-name="Vitamin D3 1000IU" 
+                            data-price="12.99" 
+                            data-image="images/Vitamin D3 1000IU.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="skincare">
+                <div class="product-image"><img src="./images/Moisturizing Lotion .jpg" width="200"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Moisturizing Lotion</h3>
+                    <p class="product-description">Hydrating lotion for dry skin</p>
+                    <div class="product-price">£8.99</div>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="5" 
+                            data-name="Moisturizing Lotion" 
+                            data-price="8.99" 
+                            data-image="images/Moisturizing Lotion .jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+            <div class="product-card" data-category="digestive">
+                <div class="product-image"><img src="./images/Produto Internacional.jpg" width="200"></div>
+                <div class="product-info">
+                    <h3 class="product-name">Probiotic Capsules</h3>
+                    <p class="product-description">Digestive health support with live cultures</p>
+                    <div class="product-price">£15.99</div>
+                    <button class="btn btn-primary add-to-cart-btn" 
+                            data-id="prod7" 
+                            data-name="Probiotic Capsules" 
+                            data-price="15.99" 
+                            data-image="images/Produto Internacional.jpg">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About MediShop</h3>
+                <p>Your trusted online pharmacy for authentic medicines and healthcare products.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/categories.html">Categories</a></li>
+                    <li><a href="pages/products.html">Products</a></li>
+                    <li><a href="pages/cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@medishop.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Health Street, Medical City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MediShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+

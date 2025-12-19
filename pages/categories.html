@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories - MediShop</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="../index.html" class="logo" style="text-decoration: none; color: inherit;">MediShop</a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="../index.html">🏠 Home</a></li>
+                    <li><a href="categories.html">📂 Categories</a></li>
+                    <li><a href="products.html">💊 Products</a></li>
+                    <li><a href="order-history.html">📦 Order History</a></li>
+                    <li><a href="login.html">👤 Login</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 Cart <span class="cart-count"
+                                id="cart-count">0</span></a></li>
+                </ul>
+                <form class="nav-search-form">
+                    <input type="text" class="nav-search-input" name="q" placeholder="Search medicines..."
+                        aria-label="Search products">
+                    <button type="submit" class="nav-search-btn">Search</button>
+                </form>
+            </nav>
+        </div>
+    </header>
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <!-- Categories Section -->
+    <section class="container">
+        <h2 class="section-title">All Categories</h2>
+        <div class="categories-grid">
+            <a href="products.html?category=pain-relief" class="category-card">
+                <div class="category-icon">💊</div>
+                <h3>Pain Relief</h3>
+                <p>Fast-acting pain relief medications for headaches, muscle pain, and more</p>
+            </a>
+            <a href="products.html?category=vitamins" class="category-card">
+                <div class="category-icon">🧪</div>
+                <h3>Vitamins & Supplements</h3>
+                <p>Essential vitamins and dietary supplements for overall health</p>
+            </a>
+
+            <a href="products.html?category=skincare" class="category-card">
+                <div class="category-icon">🧴</div>
+                <h3>Skincare</h3>
+                <p>Skincare products and dermatology treatments</p>
+            </a>
+            <a href="products.html?category=digestive" class="category-card">
+                <div class="category-icon">🍃</div>
+                <h3>Digestive Health</h3>
+                <p>Digestive aids, antacids, and probiotics</p>
+            </a>
+            <a href="products.html?category=respiratory" class="category-card">
+                <div class="category-icon">🌬️</div>
+                <h3>Respiratory Care</h3>
+                <p>Asthma medications and respiratory treatments</p>
+            </a>
+            <!-- <a href="products.html?category=cardiac" class="category-card">
+                <div class="category-icon">❤️</div>
+                <h3>Cardiac Care</h3>
+                <p>Heart health medications and supplements</p>
+            </a>-->
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About MediShop</h3>
+                <p>Your trusted online pharmacy for authentic medicines and healthcare products.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>Email: support@medishop.com</p>
+                <p>Phone: +1 (555) 123-4567</p>
+                <p>Address: 123 Health Street, Medical City</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MediShop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
